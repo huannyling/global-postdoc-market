@@ -1,0 +1,53 @@
+country,region,continent_region,n_ads,pct_salary,median_salary,share_pct
+United States,North America,North America,609,56.7,49600.0,14.38
+Canada,North America,North America,602,57.1,48800.0,14.21
+Australia,Oceania,Oceania,129,79.1,40000.0,3.05
+Singapore,East Asia,Asia,119,47.9,19600.0,2.81
+United Kingdom,Western Europe,Europe,117,77.8,36400.0,2.76
+China,East Asia,Asia,108,39.8,19200.0,2.55
+New Zealand,Oceania,Oceania,107,75.7,40700.0,2.53
+South Korea,East Asia,Asia,106,38.7,20600.0,2.5
+Norway,Western Europe,Europe,103,69.9,35600.0,2.43
+Belgium,Western Europe,Europe,103,74.8,36400.0,2.43
+France,Western Europe,Europe,100,72.0,36200.0,2.36
+Finland,Western Europe,Europe,98,70.4,36700.0,2.31
+Switzerland,Western Europe,Europe,97,68.0,36200.0,2.29
+Spain,Western Europe,Europe,93,77.4,36200.0,2.2
+Austria,Western Europe,Europe,92,60.9,36000.0,2.17
+Hong Kong,East Asia,Asia,92,35.9,18800.0,2.17
+Germany,Western Europe,Europe,91,72.5,36400.0,2.15
+Japan,East Asia,Asia,90,51.1,20600.0,2.13
+Denmark,Western Europe,Europe,86,73.3,36600.0,2.03
+Netherlands,Western Europe,Europe,85,71.8,37300.0,2.01
+Sweden,Western Europe,Europe,84,69.0,36600.0,1.98
+Portugal,Western Europe,Europe,80,73.8,35600.0,1.89
+Taiwan,East Asia,Asia,80,37.5,20000.0,1.89
+Italy,Western Europe,Europe,77,71.4,37700.0,1.82
+Bangladesh,South Asia,Asia,54,35.2,6300.0,1.28
+India,South Asia,Asia,54,29.6,6600.0,1.28
+Pakistan,South Asia,Asia,48,43.8,6500.0,1.13
+Chile,Latin America,Latin America,42,26.2,10100.0,0.99
+Israel,Middle East,Asia/Middle East,39,48.7,32300.0,0.92
+Colombia,Latin America,Latin America,39,46.2,10000.0,0.92
+Mexico,Latin America,Latin America,37,32.4,9800.0,0.87
+Romania,Eastern Europe,Europe,37,48.6,15800.0,0.87
+Argentina,Latin America,Latin America,36,33.3,10400.0,0.85
+UAE,Middle East,Asia/Middle East,35,48.6,29700.0,0.83
+Croatia,Eastern Europe,Europe,35,54.3,16700.0,0.83
+Czech Republic,Eastern Europe,Europe,34,38.2,15000.0,0.8
+Serbia,Eastern Europe,Europe,34,44.1,16200.0,0.8
+Russia,Eastern Europe,Europe,31,83.9,15500.0,0.73
+Saudi Arabia,Middle East,Asia/Middle East,31,32.3,32800.0,0.73
+Brazil,Latin America,Latin America,29,55.2,10300.0,0.68
+Turkey,Middle East,Asia/Middle East,29,51.7,31800.0,0.68
+Iran,Middle East,Asia/Middle East,28,42.9,29500.0,0.66
+Poland,Eastern Europe,Europe,27,44.4,16400.0,0.64
+Qatar,Middle East,Asia/Middle East,26,53.8,33300.0,0.61
+Slovakia,Eastern Europe,Europe,26,38.5,15600.0,0.61
+South Africa,Africa,Africa,23,26.1,7500.0,0.54
+Egypt,Africa,Africa,23,26.1,7800.0,0.54
+Hungary,Eastern Europe,Europe,21,52.4,15200.0,0.5
+Ghana,Africa,Africa,19,36.8,7700.0,0.45
+Ethiopia,Africa,Africa,18,11.1,6700.0,0.43
+Kenya,Africa,Africa,17,41.2,7300.0,0.4
+Nigeria,Africa,Africa,15,46.7,7500.0,0.35

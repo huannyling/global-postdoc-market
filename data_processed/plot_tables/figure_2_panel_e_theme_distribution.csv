@@ -1,0 +1,73 @@
+region,theme,share
+Europe,Computer Science Ai,0.024838549428713365
+Europe,Ecology Environment Climate,0.01689021361152509
+Europe,Economics,0.01018380526577248
+Europe,Engineering,0.05265772478887233
+Europe,Health Medicine,0.05911574764033781
+Europe,Interdisciplinary,0.0004967709885742673
+Europe,Life Sciences,0.041728763040238454
+Europe,Physical Sciences,0.061599602583209144
+Europe,Social Sciences,0.005961251862891207
+North America,Computer Science Ai,0.01293759512937595
+North America,Ecology Environment Climate,0.01141552511415525
+North America,Economics,0.00076103500761035
+North America,Engineering,0.02054794520547945
+North America,Health Medicine,0.076103500761035
+North America,Interdisciplinary,0.00076103500761035
+North America,Life Sciences,0.14687975646879756
+North America,Physical Sciences,0.04794520547945205
+North America,Social Sciences,0.0030441400304414
+Asia,Computer Science Ai,0.03793103448275862
+Asia,Ecology Environment Climate,0.01896551724137931
+Asia,Economics,0.01293103448275862
+Asia,Engineering,0.06293103448275862
+Asia,Health Medicine,0.0706896551724138
+Asia,Interdisciplinary,0.002586206896551724
+Asia,Life Sciences,0.026724137931034484
+Asia,Physical Sciences,0.06810344827586207
+Asia,Social Sciences,0.01206896551724138
+Oceania,Computer Science Ai,0.008620689655172414
+Oceania,Ecology Environment Climate,0.017241379310344827
+Oceania,Economics,0.005747126436781609
+Oceania,Engineering,0.05747126436781609
+Oceania,Health Medicine,0.09195402298850575
+Oceania,Interdisciplinary,0.0
+Oceania,Life Sciences,0.031609195402298854
+Oceania,Physical Sciences,0.05459770114942529
+Oceania,Social Sciences,0.008620689655172414
+South America,Computer Science Ai,0.0
+South America,Ecology Environment Climate,0.0
+South America,Economics,0.0
+South America,Engineering,0.0
+South America,Health Medicine,0.25
+South America,Interdisciplinary,0.0
+South America,Life Sciences,0.25
+South America,Physical Sciences,0.25
+South America,Social Sciences,0.0
+Africa,Computer Science Ai,0.07692307692307693
+Africa,Ecology Environment Climate,0.03296703296703297
+Africa,Economics,0.02197802197802198
+Africa,Engineering,0.13186813186813187
+Africa,Health Medicine,0.02197802197802198
+Africa,Interdisciplinary,0.0
+Africa,Life Sciences,0.10989010989010989
+Africa,Physical Sciences,0.0989010989010989
+Africa,Social Sciences,0.0
+Middle East,Computer Science Ai,0.2
+Middle East,Ecology Environment Climate,0.0
+Middle East,Economics,0.0
+Middle East,Engineering,0.0
+Middle East,Health Medicine,0.0
+Middle East,Interdisciplinary,0.2
+Middle East,Life Sciences,0.0
+Middle East,Physical Sciences,0.0
+Middle East,Social Sciences,0.0
+,Computer Science Ai,0.03653846153846154
+,Ecology Environment Climate,0.025
+,Economics,0.0057692307692307696
+,Engineering,0.051923076923076926
+,Health Medicine,0.04230769230769231
+,Interdisciplinary,0.009615384615384616
+,Life Sciences,0.057692307692307696
+,Physical Sciences,0.04807692307692308
+,Social Sciences,0.021153846153846155

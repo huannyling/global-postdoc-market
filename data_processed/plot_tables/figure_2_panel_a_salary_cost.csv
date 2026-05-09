@@ -1,0 +1,9 @@
+country,region,median_salary_annual_usd,median_cost_index,postings
+Austria,Europe,9.844999999999999,65.0,26
+United Kingdom,Europe,28667.415,71.9,18
+Finland,Europe,75330.0,71.9,8
+Canada,North America,133200.0,71.9,2
+China,Asia,79660.89,71.9,2
+Unknown,Unknown,77852.945,71.9,2
+Australia,Oceania,95847.76,71.9,1
+United States,North America,758.87,96.5,1

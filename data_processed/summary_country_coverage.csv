@@ -1,0 +1,114 @@
+country,year,postings,sources,text_coverage
+Australia,2024.0,1,1,0.0
+Australia,2025.0,4,1,0.0
+Australia,2026.0,137,3,0.0
+Australia,,185,1,0.0
+Austria,2025.0,1,1,0.0
+Austria,2026.0,18,2,0.0
+Austria,,32,2,0.0
+Belgium,2026.0,16,2,0.0
+Belgium,,3,1,0.0
+Brazil,2026.0,4,2,0.0
+Canada,2025.0,5,1,0.0
+Canada,2026.0,59,2,0.0
+Canada,,12,2,0.0
+China,2024.0,10,1,0.0
+China,2025.0,71,1,0.0
+China,2026.0,271,2,0.0
+China,,157,2,0.0
+Cyprus,2026.0,3,2,0.0
+Cyprus,,2,1,0.0
+Czech Republic,2026.0,1,1,0.0
+Czech Republic,,44,2,0.0
+Denmark,2026.0,30,2,0.0
+Denmark,,4,1,0.0
+European Union,2026.0,1,1,0.0
+Finland,2026.0,18,2,0.0
+Finland,,36,2,0.0
+France,2025.0,6,1,0.0
+France,2026.0,196,2,0.0
+France,,8,3,0.0
+Germany,2025.0,32,1,0.0
+Germany,2026.0,332,3,0.0
+Germany,,30,3,0.0
+Greece,,27,1,0.0
+Hong Kong,2025.0,3,1,0.0
+Hong Kong,2026.0,8,2,0.0
+Hong Kong,,175,1,0.0
+Hungary,2026.0,1,1,0.0
+Hungary,,1,1,0.0
+India,2025.0,11,1,0.0
+India,2026.0,65,2,0.0
+India,,16,2,0.0
+Ireland,2026.0,60,3,0.0
+Ireland,,22,2,0.0
+Israel,2026.0,1,1,0.0
+Italy,2025.0,1,1,0.0
+Italy,2026.0,58,3,0.0
+Italy,,1,1,0.0
+Japan,2025.0,7,1,0.0
+Japan,2026.0,32,2,0.0
+Japan,,3,2,0.0
+Kazakhstan,2026.0,1,1,0.0
+Latvia,2026.0,2,1,0.0
+Lebanon,,1,1,0.0
+Lithuania,2026.0,3,1,0.0
+Luxembourg,2025.0,2,1,0.0
+Luxembourg,2026.0,9,2,0.0
+Luxembourg,,4,1,0.0
+Malaysia,,1,1,0.0
+Mexico,2026.0,6,1,0.0
+Morocco,2026.0,8,1,0.0
+Morocco,,73,1,0.0
+Netherlands,2024.0,1,1,0.0
+Netherlands,2025.0,1,1,0.0
+Netherlands,2026.0,284,3,0.0
+Netherlands,,15,3,0.0
+New Zealand,2026.0,9,2,0.0
+New Zealand,,12,1,0.0
+Nigeria,2026.0,1,1,0.0
+Norway,2026.0,22,3,0.0
+Pakistan,2026.0,3,1,0.0
+Poland,2026.0,18,2,0.0
+Poland,,1,1,0.0
+Portugal,2025.0,8,1,0.0
+Portugal,2026.0,19,2,0.0
+Portugal,,1,1,0.0
+Qatar,,1,1,0.0
+Romania,2026.0,2,1,0.0
+Saudi Arabia,2026.0,1,1,0.0
+Singapore,2024.0,2,1,0.0
+Singapore,2025.0,21,1,0.0
+Singapore,2026.0,115,2,0.0
+Singapore,,114,2,0.0
+Slovakia,2026.0,1,1,0.0
+South Africa,2026.0,4,1,0.0
+South Africa,,5,1,0.0
+South Korea,2025.0,1,1,0.0
+South Korea,2026.0,25,1,0.0
+Spain,2025.0,1,1,0.0
+Spain,2026.0,30,2,0.0
+Spain,,1,1,0.0
+Sweden,2026.0,125,3,0.0
+Sweden,,15,2,0.0
+Switzerland,2025.0,10,1,0.0
+Switzerland,2026.0,99,3,0.0
+Switzerland,,26,3,0.0
+Taiwan,2025.0,2,1,0.0
+Taiwan,2026.0,4,1,0.0
+Taiwan,,4,2,0.0
+United Arab Emirates,2026.0,1,1,0.0
+United Kingdom,2025.0,3,2,0.0
+United Kingdom,2026.0,2181,3,0.0
+United Kingdom,,159,3,0.0
+United States,2024.0,17,1,0.0
+United States,2025.0,193,1,0.0
+United States,2026.0,886,1,0.0
+United States,,136,1,0.0
+Unknown,2024.0,4,1,0.0
+Unknown,2025.0,25,1,0.0
+Unknown,2026.0,313,2,0.0
+Unknown,,177,2,0.0
+Uzbekistan,,12,1,0.0
+Vietnam,2026.0,1,1,0.0
+Vietnam,,25,1,0.0

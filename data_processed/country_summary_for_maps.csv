@@ -1,0 +1,54 @@
+country,region,postings,salary_transparency_rate,contract_transparency_rate,benefits_transparency_rate,map_country,low_count_flag,transparency_sample_sufficient,in_map_dataset,point_marker_used,map_notes
+United Kingdom,Europe,2343,0.8356807511737089,0.0,0.008962868117797696,United Kingdom,False,True,True,False,
+United States,North America,1232,0.030032467532467532,0.0,0.013798701298701298,United States of America,False,True,True,False,
+Unknown,Unknown,519,0.0905587668593449,0.0,0.0038535645472061657,Unknown,False,True,False,False,country_not_in_polygon_layer
+China,Asia,509,0.1100196463654224,0.0,0.009823182711198428,China,False,True,True,False,
+Germany,Europe,394,0.030456852791878174,0.0,0.0,Germany,False,True,True,False,
+Australia,Oceania,327,0.42813455657492355,0.0,0.0,Australia,False,True,True,False,
+Netherlands,Europe,301,0.053156146179401995,0.0,0.0,Netherlands,False,True,True,False,
+Singapore,Asia,252,0.0,0.0,0.0,Singapore,False,True,False,True,country_not_in_polygon_layer;plotted_as_point_marker
+France,Europe,210,0.004761904761904762,0.0,0.0,France,False,True,True,False,
+Hong Kong,Asia,186,0.021505376344086023,0.0,0.0,Hong Kong,False,True,False,False,country_not_in_polygon_layer
+Sweden,Europe,140,0.0,0.0,0.0,Sweden,False,True,True,False,
+Switzerland,Europe,135,0.007407407407407408,0.0,0.0,Switzerland,False,True,True,False,
+India,Asia,92,0.0,0.0,0.0,India,False,True,True,False,
+Ireland,Europe,82,0.8658536585365854,0.0,0.0,Ireland,False,True,True,False,
+Morocco,Africa,81,0.0,0.0,0.0,Morocco,False,True,True,False,
+Canada,North America,76,0.07894736842105263,0.0,0.0,Canada,False,True,True,False,
+Italy,Europe,60,0.0,0.0,0.0,Italy,False,True,True,False,
+Finland,Europe,54,0.4444444444444444,0.0,0.0,Finland,False,True,True,False,
+Austria,Europe,51,0.6078431372549019,0.0,0.0,Austria,False,True,True,False,
+Czech Republic,Europe,45,0.044444444444444446,0.0,0.022222222222222223,Czech Republic,False,False,True,False,low_transparency_sample
+Japan,Asia,42,0.047619047619047616,0.0,0.0,Japan,False,False,True,False,low_transparency_sample
+Denmark,Europe,34,0.0,0.0,0.0,Denmark,True,False,True,False,low_count;low_transparency_sample
+Spain,Europe,32,0.03125,0.0,0.0,Spain,True,False,True,False,low_count;low_transparency_sample
+Portugal,Europe,28,0.0,0.0,0.0,Portugal,True,False,True,False,low_count;low_transparency_sample
+Greece,Europe,27,0.0,0.0,0.0,Greece,True,False,True,False,low_count;low_transparency_sample
+South Korea,Asia,26,0.0,0.0,0.0,South Korea,True,False,True,False,low_count;low_transparency_sample
+Vietnam,Asia,26,0.0,0.0,0.0,Vietnam,True,False,True,False,low_count;low_transparency_sample
+Norway,Europe,22,0.045454545454545456,0.0,0.0,Norway,True,False,True,False,low_count;low_transparency_sample
+New Zealand,Oceania,21,0.8571428571428571,0.0,0.0,New Zealand,True,False,True,False,low_count;low_transparency_sample
+Belgium,Europe,19,0.0,0.0,0.0,Belgium,True,False,True,False,low_count;low_transparency_sample
+Poland,Europe,19,0.05263157894736842,0.0,0.0,Poland,True,False,True,False,low_count;low_transparency_sample
+Luxembourg,Europe,15,0.0,0.0,0.0,Luxembourg,True,False,True,False,low_count;low_transparency_sample
+Uzbekistan,Asia,12,0.8333333333333334,0.0,0.0,Uzbekistan,True,False,True,False,low_count;low_transparency_sample
+Taiwan,Asia,10,0.4,0.0,0.2,Taiwan,True,False,True,False,low_count;low_transparency_sample
+South Africa,Africa,9,0.0,0.0,0.0,South Africa,True,False,True,False,low_count;low_transparency_sample
+Mexico,North America,6,0.0,0.0,0.0,Mexico,True,False,True,False,low_count;low_transparency_sample
+Cyprus,Europe,5,0.0,0.0,0.0,Cyprus,True,False,True,False,low_count;low_transparency_sample
+Brazil,South America,4,0.0,0.0,0.0,Brazil,True,False,True,False,low_count;low_transparency_sample
+Lithuania,Europe,3,0.0,0.0,0.0,Lithuania,True,False,True,False,low_count;low_transparency_sample
+Pakistan,Asia,3,0.0,0.0,0.0,Pakistan,True,False,True,False,low_count;low_transparency_sample
+Hungary,Europe,2,0.0,0.0,0.0,Hungary,True,False,True,False,low_count;low_transparency_sample
+Latvia,Europe,2,0.0,0.0,0.0,Latvia,True,False,True,False,low_count;low_transparency_sample
+Romania,Europe,2,0.0,0.0,0.0,Romania,True,False,True,False,low_count;low_transparency_sample
+European Union,Unknown,1,0.0,0.0,0.0,European Union,True,False,False,False,country_not_in_polygon_layer;low_count;low_transparency_sample
+Israel,Middle East,1,0.0,0.0,0.0,Israel,True,False,True,False,low_count;low_transparency_sample
+Kazakhstan,Asia,1,1.0,0.0,0.0,Kazakhstan,True,False,True,False,low_count;low_transparency_sample
+Lebanon,Middle East,1,0.0,0.0,0.0,Lebanon,True,False,True,False,low_count;low_transparency_sample
+Malaysia,Asia,1,1.0,0.0,0.0,Malaysia,True,False,True,False,low_count;low_transparency_sample
+Nigeria,Africa,1,0.0,0.0,0.0,Nigeria,True,False,True,False,low_count;low_transparency_sample
+Qatar,Middle East,1,0.0,0.0,0.0,Qatar,True,False,True,False,low_count;low_transparency_sample
+Saudi Arabia,Middle East,1,0.0,0.0,0.0,Saudi Arabia,True,False,True,False,low_count;low_transparency_sample
+Slovakia,Europe,1,0.0,0.0,0.0,Slovakia,True,False,True,False,low_count;low_transparency_sample
+United Arab Emirates,Middle East,1,0.0,0.0,0.0,United Arab Emirates,True,False,True,False,low_count;low_transparency_sample

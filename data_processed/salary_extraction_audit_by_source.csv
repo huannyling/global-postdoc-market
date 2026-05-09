@@ -1,0 +1,8 @@
+source,n_records,n_numeric_original,numeric_rate_original_%,n_salary_text_detected_v2,salary_text_rate_v2_%,n_numeric_extracted_v2,salary_numeric_rate_v2_%,example_snippets
+EURAXESS,362,0,0.0,0,0.0,0,0.0,
+EuroScience Jobs,77,21,27.3,21,27.3,21,27.3,"€ 70,167.44 per year gross | € 70,200.20 per year gross | From € 4,130  up to € 4,550 per month | From € 3700 per month | € 46,805 - € 53,391 per year"
+jobs.ac.uk,2169,1886,87.0,2169,100.0,1886,87.0,"Salary: £20,780 per annum | Salary: £42,807.59 to £57,559.32 per annum, plus 17% superan | Salary: £28,162.50 to £39,427.50 p.a. plus benefits | Salary: £43,000 to £76,000 p.a. Starting salary | Salary: £43,000 to £76,000 p.a. Starting salary"
+LinkedIn,2780,0,0.0,0,0.0,0,0.0,
+Nature Careers,802,0,0.0,447,55.7,242,30.2,"Leading talents will be directly appointed to the tenured po | : $125,000 to $184,500 | € 95.000 | Jointly founded by the Chinese Academy of Sciences (CAS) and | $109,253"
+Science Careers,248,57,23.0,125,50.4,57,23.0,"Assistant professor - $120,000 to 140,000 CAD Associate prof | $95,187 to $139,203 | 150,000 to 200,000 | Salary 59 123,09 $ per year + other benefits (mobility and f | Salary range: 60 K€ minimum"
+THE Unijobs,1201,417,34.7,562,46.8,417,34.7,"$102,024 - $109,307 per annum (plus 17% superannuation) | $102,024 - $109,307 per annum (plus 17% superannuation) | $64.33 to $74.46 per hour plus an employer contribution of 1 | $114,917 - $135,932 per annum | $114,151 - $161,145 per annum (plus 17% superannuation)"

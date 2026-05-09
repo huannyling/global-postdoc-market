@@ -1,0 +1,25 @@
+region,metric,share
+Europe,salary_transparency,0.5263288623944362
+North America,salary_transparency,0.03272450532724505
+Asia,salary_transparency,0.06724137931034482
+Oceania,salary_transparency,0.4540229885057471
+South America,salary_transparency,0.0
+Africa,salary_transparency,0.0
+Middle East,salary_transparency,0.0
+,salary_transparency,0.09038461538461538
+Europe,contract_transparency,0.0
+North America,contract_transparency,0.0
+Asia,contract_transparency,0.0
+Oceania,contract_transparency,0.0
+South America,contract_transparency,0.0
+Africa,contract_transparency,0.0
+Middle East,contract_transparency,0.0
+,contract_transparency,0.0
+Europe,benefits_transparency,0.00546448087431694
+North America,benefits_transparency,0.01293759512937595
+Asia,benefits_transparency,0.00603448275862069
+Oceania,benefits_transparency,0.0
+South America,benefits_transparency,0.0
+Africa,benefits_transparency,0.0
+Middle East,benefits_transparency,0.0
+,benefits_transparency,0.0038461538461538464

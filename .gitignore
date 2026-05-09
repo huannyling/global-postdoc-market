@@ -2,6 +2,7 @@
 .claude/
 .mplconfig/
 .venv/
+CLAUDE.md
 __pycache__/
 *.pyc
 *.pyo
